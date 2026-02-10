@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flask Assignment</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-white text-zinc-950 antialiased min-h-screen flex flex-col">
+
+    <header class="border-b border-zinc-200">
+        <div class="flex h-16 items-center px-8 container mx-auto justify-between">
+            <div class="flex items-center space-x-6">
+                <a href="/" class="font-bold text-lg tracking-tight">AssignmentApp</a>
+                <nav class="flex items-center space-x-4 text-sm font-medium text-zinc-500">
+                    <a href="#" class="transition-colors hover:text-zinc-950">Overview</a>
+                    <a href="#" class="transition-colors hover:text-zinc-950">Settings</a>
+                </nav>
+            </div>
+            <div class="flex items-center space-x-4">
+                <a href="/login" class="text-sm font-medium text-red-500 hover:text-red-600">Logout</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-1 py-10 container mx-auto px-8">
+        {% block content %}{% endblock %}
+    </main>
+
+</body>
+</html>
